@@ -1,0 +1,10 @@
+experiment,variant,seed,episodes,training_time_sec,env_steps,eval_mean_score,eval_std_score,eval_max_score,eval_mean_steps,eval_mean_reward,eval_collision_rate,final_train_avg,auc_score,episodes_to_threshold,run_dir
+replay_capacity,capacity=1000,0,600,98.08,37245,21.64,10.12928669648519,40.0,414.44,207.2,0.92,1.89,0.7649127134165105,,results\experiments\runs\replay_capacity\capacity_1000_seed0
+replay_capacity,capacity=1000,1,600,100.7,37846,2.08,2.5462256981898617,11.0,535.9,20.8,0.0,1.49,0.8161715531983837,,results\experiments\runs\replay_capacity\capacity_1000_seed1
+replay_capacity,capacity=1000,2,600,97.36,36829,37.38,10.522842015426853,68.0,1176.22,363.8,1.0,1.03,0.7764674643612373,,results\experiments\runs\replay_capacity\capacity_1000_seed2
+replay_capacity,capacity=10000,0,600,101.92,38473,32.92,12.091217929572197,74.0,495.54,319.2,1.0,3.09,1.1954281172851957,,results\experiments\runs\replay_capacity\capacity_10000_seed0
+replay_capacity,capacity=10000,1,600,109.47,41011,29.5,10.122212390256854,51.0,426.66,285.0,1.0,4.14,1.289133011761235,,results\experiments\runs\replay_capacity\capacity_10000_seed1
+replay_capacity,capacity=10000,2,600,111.06,41907,29.98,10.614756767090322,62.0,466.56,289.8,1.0,3.93,1.3357045105234984,,results\experiments\runs\replay_capacity\capacity_10000_seed2
+replay_capacity,capacity=100000,0,600,107.52,40339,29.54,9.88342252543756,64.0,466.68,285.4,1.0,3.6,1.2731781172851955,,results\experiments\runs\replay_capacity\capacity_100000_seed0
+replay_capacity,capacity=100000,1,600,88.21,41589,30.44,10.742173230510003,52.0,442.7,294.4,1.0,4.02,1.3109663450945683,,results\experiments\runs\replay_capacity\capacity_100000_seed1
+replay_capacity,capacity=100000,2,600,85.6,40650,4.74,5.9720778867756135,30.0,846.84,47.4,0.0,3.25,1.242437843856832,,results\experiments\runs\replay_capacity\capacity_100000_seed2

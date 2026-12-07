@@ -1,0 +1,7 @@
+experiment,variant,seed,episodes,training_time_sec,env_steps,eval_mean_score,eval_std_score,eval_max_score,eval_mean_steps,eval_mean_reward,eval_collision_rate,final_train_avg,auc_score,episodes_to_threshold,run_dir
+state_representation,basic_11,0,600,144.09,40339,29.54,9.88342252543756,64.0,466.68,285.4,1.0,3.6,1.2731781172851955,,results\experiments\runs\state_representation\basic_11_seed0
+state_representation,basic_11,1,600,148.76,41589,30.44,10.742173230510003,52.0,442.7,294.4,1.0,4.02,1.3109663450945683,,results\experiments\runs\state_representation\basic_11_seed1
+state_representation,basic_11,2,600,144.81,40650,4.74,5.9720778867756135,30.0,846.84,47.4,0.0,3.25,1.242437843856832,,results\experiments\runs\state_representation\basic_11_seed2
+state_representation,flood_14,0,600,2769.93,39946,45.94,18.788196468277956,84.0,913.44,450.2,0.92,3.47,1.2905961801036943,,results\experiments\runs\state_representation\flood_14_seed0
+state_representation,flood_14,1,600,2787.69,42949,70.2,21.439996954005267,115.0,1616.6,692.0,1.0,3.95,1.4961187074282043,,results\experiments\runs\state_representation\flood_14_seed1
+state_representation,flood_14,2,600,2772.99,40375,71.4,20.589277970510253,115.0,1729.24,704.0,1.0,3.04,1.2966059250155964,,results\experiments\runs\state_representation\flood_14_seed2

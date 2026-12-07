@@ -1,0 +1,13 @@
+experiment,variant,seed,episodes,training_time_sec,env_steps,eval_mean_score,eval_std_score,eval_max_score,eval_mean_steps,eval_mean_reward,eval_collision_rate,final_train_avg,auc_score,episodes_to_threshold,run_dir
+learning_rate,lr=0.0001,0,600,137.26,44358,34.84,9.858923234661013,56.0,516.28,338.4,1.0,4.71,1.5600994419215874,,results\experiments\runs\learning_rate\lr_0.0001_seed0
+learning_rate,lr=0.0001,1,600,126.3,40101,37.34,11.336432149382407,61.0,569.82,363.4,1.0,3.84,1.3192286855207522,,results\experiments\runs\learning_rate\lr_0.0001_seed1
+learning_rate,lr=0.0001,2,600,128.93,41136,31.96,10.472432226311797,59.0,555.42,309.6,1.0,3.54,1.2750584475455136,,results\experiments\runs\learning_rate\lr_0.0001_seed2
+learning_rate,lr=0.0005,0,600,123.2,39009,34.36,11.215441250747988,60.0,565.74,333.6,1.0,2.65,1.0938058782031599,,results\experiments\runs\learning_rate\lr_0.0005_seed0
+learning_rate,lr=0.0005,1,600,138.11,44349,28.82,10.011605510504257,49.0,462.9,278.2,1.0,4.76,1.4064867844942328,,results\experiments\runs\learning_rate\lr_0.0005_seed1
+learning_rate,lr=0.0005,2,600,134.7,43249,19.92,8.422128287906757,39.0,391.38,190.0,0.92,3.62,1.4184044790481323,,results\experiments\runs\learning_rate\lr_0.0005_seed2
+learning_rate,lr=0.001,0,600,126.66,40339,29.54,9.88342252543756,64.0,466.68,285.4,1.0,3.6,1.2731781172851955,,results\experiments\runs\learning_rate\lr_0.001_seed0
+learning_rate,lr=0.001,1,600,100.01,41589,30.44,10.742173230510003,52.0,442.7,294.4,1.0,4.02,1.3109663450945683,,results\experiments\runs\learning_rate\lr_0.001_seed1
+learning_rate,lr=0.001,2,600,98.4,40650,4.74,5.9720778867756135,30.0,846.84,47.4,0.0,3.25,1.242437843856832,,results\experiments\runs\learning_rate\lr_0.001_seed2
+learning_rate,lr=0.005,0,600,96.41,40081,28.3,10.579630023236703,52.0,419.76,273.0,1.0,3.59,1.277537781933234,,results\experiments\runs\learning_rate\lr_0.005_seed0
+learning_rate,lr=0.005,1,600,96.66,40184,32.46,9.245429096784717,51.0,501.7,314.6,1.0,2.94,1.0953507015220332,,results\experiments\runs\learning_rate\lr_0.005_seed1
+learning_rate,lr=0.005,2,600,103.01,43222,25.72,9.046456065605955,47.0,409.06,247.2,1.0,3.43,1.322814826111336,,results\experiments\runs\learning_rate\lr_0.005_seed2

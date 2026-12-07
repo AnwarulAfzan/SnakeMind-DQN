@@ -1,0 +1,45 @@
+21:51:00 | Training 'base' on cpu | episodes 1..1500 | net 18,435 params
+21:51:17 | ep    100 | score   0 | avg100   0.07 | best   1 | eps 0.866 | loss 0.018683 | 17s
+21:51:19 |    eval@100: mean 0.80 ± 1.01 | max 4 | collisions 5%
+21:51:44 | ep    200 | score   0 | avg100   0.38 | best   3 | eps 0.712 | loss 0.039777 | 44s
+21:51:51 |    eval@200: mean 12.65 ± 9.42 | max 30 | collisions 25%
+21:52:12 | ep    300 | score   1 | avg100   1.13 | best   4 | eps 0.579 | loss 0.097899 | 72s
+21:52:16 |    eval@300: mean 10.60 ± 6.09 | max 22 | collisions 50%
+21:52:38 | ep    400 | score   0 | avg100   1.87 | best   6 | eps 0.457 | loss 0.15326 | 98s
+21:52:40 |    eval@400: mean 22.95 ± 9.92 | max 38 | collisions 100%
+21:53:00 | ep    500 | score   2 | avg100   2.30 | best   6 | eps 0.339 | loss 0.176752 | 120s
+21:53:03 |    eval@500: mean 35.25 ± 15.46 | max 74 | collisions 100%
+21:53:23 | ep    600 | score   6 | avg100   3.37 | best  14 | eps 0.202 | loss 0.222602 | 143s
+21:53:25 |    eval@600: mean 26.55 ± 10.52 | max 49 | collisions 100%
+21:54:14 | ep    700 | score  22 | avg100  12.22 | best  41 | eps 0.010 | loss 0.344432 | 194s
+21:54:16 |    eval@700: mean 21.50 ± 7.73 | max 35 | collisions 100%
+21:55:47 | ep    800 | score  10 | avg100  21.79 | best  44 | eps 0.010 | loss 0.453781 | 287s
+21:55:50 |    eval@800: mean 36.45 ± 13.36 | max 68 | collisions 100%
+21:57:40 | ep    900 | score  31 | avg100  23.54 | best  49 | eps 0.010 | loss 0.599727 | 400s
+21:57:43 |    eval@900: mean 35.85 ± 14.28 | max 70 | collisions 100%
+21:59:33 | ep   1000 | score  28 | avg100  24.02 | best  49 | eps 0.010 | loss 0.601084 | 513s
+21:59:34 |    eval@1000: mean 20.00 ± 6.37 | max 31 | collisions 100%
+22:01:17 | ep   1100 | score  23 | avg100  21.96 | best  49 | eps 0.010 | loss 0.635196 | 617s
+22:01:19 |    eval@1100: mean 29.85 ± 14.42 | max 53 | collisions 100%
+22:03:06 | ep   1200 | score  22 | avg100  21.77 | best  49 | eps 0.010 | loss 0.623315 | 726s
+22:03:07 |    eval@1200: mean 21.85 ± 11.34 | max 51 | collisions 100%
+22:04:56 | ep   1300 | score  30 | avg100  22.45 | best  49 | eps 0.010 | loss 0.630062 | 836s
+22:04:59 |    eval@1300: mean 34.50 ± 11.24 | max 48 | collisions 100%
+22:06:49 | ep   1400 | score  26 | avg100  23.22 | best  49 | eps 0.010 | loss 0.609691 | 949s
+22:06:51 |    eval@1400: mean 28.70 ± 12.82 | max 65 | collisions 100%
+22:08:48 | ep   1500 | score  21 | avg100  23.05 | best  49 | eps 0.010 | loss 0.583444 | 1068s
+22:08:51 |    eval@1500: mean 34.25 ± 9.30 | max 53 | collisions 100%
+
+Training finished:
+  run: base
+  episodes_completed: 1500
+  env_steps: 344402
+  gradient_updates: 343403
+  training_time_sec: 1071.17
+  best_train_score: 49
+  final_moving_avg_score: 23.05
+  best_eval_mean_score: 36.45
+  device: cpu
+  seed: 42
+
+Run folder: D:\SnakeMind-DQN\runs\base

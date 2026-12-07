@@ -1,0 +1,21 @@
+# Runtime dependencies. Versions are minimums; see "Verified environment" in README.md
+# for the exact versions the test suite was run against.
+#
+# CPU-only PyTorch (smaller, no GPU needed):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+# NVIDIA GPU (optional): follow https://pytorch.org/get-started/locally/
+torch>=2.2
+numpy>=1.26
+gymnasium>=1.0
+pygame>=2.5
+pandas>=2.1
+matplotlib>=3.8
+pyyaml>=6.0
+streamlit>=1.37
+
+# Development / testing
+pytest>=8.0
+pytest-cov>=5.0
+
+# Optional
+# tensorboard>=2.15

@@ -1,0 +1,65 @@
+# SnakeMind-DQN default configuration.
+# Any value can be overridden from the command line, e.g.:
+#   python train.py --set agent.lr=0.0005 --set training.episodes=500
+
+env:
+  width: 20
+  height: 20
+  initial_length: 3
+  starvation_factor: 100     # stop after 100 * len(snake) steps without food
+  max_episode_steps: 0       # 0 = no hard cap
+
+reward:
+  food: 10.0
+  death: -10.0
+  step: 0.0
+  starvation_mode: truncate  # truncate (no penalty) | terminate (penalty below)
+  starvation: -10.0
+  distance_shaping: 0.0      # 0 disables shaping
+
+state:
+  kind: basic                # basic (11 features) | flood (14 features)
+
+agent:
+  lr: 0.001
+  gamma: 0.99
+  batch_size: 64
+  buffer_capacity: 100000
+  learning_starts: 1000
+  train_frequency: 1
+  target_update_interval: 1000
+  epsilon_start: 1.0
+  epsilon_end: 0.01
+  epsilon_decay: linear      # linear | exponential
+  epsilon_decay_steps: 50000
+  epsilon_decay_rate: 0.9999
+  double_dqn: false
+  grad_clip_norm: 10.0
+  network:
+    hidden_sizes: [128, 128]
+    activation: relu
+
+training:
+  episodes: 1000
+  seed: 42
+  device: cpu                # cpu | cuda | auto
+  torch_threads: 1
+  runs_dir: runs
+  run_name: ""
+  checkpoint_interval: 100
+  eval_interval: 100
+  eval_episodes: 20
+  log_interval: 10
+  moving_average_window: 100
+  save_replay_buffer: true
+  tensorboard: false
+
+evaluation:
+  episodes: 100
+  seed: 10000                # disjoint from the training seed range
+  epsilon: 0.0
+
+render:
+  cell_size: 24
+  fps: 15
+  panel_width: 260

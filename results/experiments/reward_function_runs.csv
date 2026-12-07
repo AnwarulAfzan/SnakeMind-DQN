@@ -1,0 +1,16 @@
+experiment,variant,seed,episodes,training_time_sec,env_steps,eval_mean_score,eval_std_score,eval_max_score,eval_mean_steps,eval_mean_reward,eval_collision_rate,final_train_avg,auc_score,episodes_to_threshold,run_dir
+reward_function,baseline(+10/-10),0,600,151.82,40339,29.54,9.88342252543756,64.0,466.68,285.4,1.0,3.6,1.2731781172851955,,results\experiments\runs\reward_function\baseline__10_-10__seed0
+reward_function,baseline(+10/-10),1,600,157.88,41589,30.44,10.742173230510003,52.0,442.7,294.4,1.0,4.02,1.3109663450945683,,results\experiments\runs\reward_function\baseline__10_-10__seed1
+reward_function,baseline(+10/-10),2,600,153.96,40650,4.74,5.9720778867756135,30.0,846.84,47.4,0.0,3.25,1.242437843856832,,results\experiments\runs\reward_function\baseline__10_-10__seed2
+reward_function,step_penalty_-0.01,0,600,153.56,40465,28.34,11.033548099930021,55.0,452.48,268.8852000000022,1.0,3.41,1.3385023100083844,,results\experiments\runs\reward_function\step_penalty_-0.01_seed0
+reward_function,step_penalty_-0.01,1,600,145.17,38611,21.26,8.794269934080338,47.0,349.68,199.11320000000097,1.0,3.06,1.0560214133464836,,results\experiments\runs\reward_function\step_penalty_-0.01_seed1
+reward_function,step_penalty_-0.01,2,600,152.08,39993,34.76,12.191599650612561,66.0,538.96,332.220400000003,1.0,3.12,1.186848645967289,,results\experiments\runs\reward_function\step_penalty_-0.01_seed2
+reward_function,distance_shaping_0.1,0,600,156.1,41175,32.68,12.075341715703965,65.0,506.14,357.03800000000194,1.0,3.62,1.5193222393104926,,results\experiments\runs\reward_function\distance_shaping_0.1_seed0
+reward_function,distance_shaping_0.1,1,600,165.9,44143,31.82,9.913277017439277,52.0,470.72,347.0500000000016,1.0,4.96,1.7060167360454097,,results\experiments\runs\reward_function\distance_shaping_0.1_seed1
+reward_function,distance_shaping_0.1,2,600,153.47,40724,33.04,11.591622590721038,61.0,500.32,360.616000000002,1.0,3.61,1.5235870520230448,,results\experiments\runs\reward_function\distance_shaping_0.1_seed2
+reward_function,starvation_terminate_-10,0,600,152.73,40339,29.54,9.88342252543756,64.0,466.68,285.4,1.0,3.6,1.2731781172851955,,results\experiments\runs\reward_function\starvation_terminate_-10_seed0
+reward_function,starvation_terminate_-10,1,600,157.1,41589,30.44,10.742173230510003,52.0,442.7,294.4,1.0,4.02,1.3109663450945683,,results\experiments\runs\reward_function\starvation_terminate_-10_seed1
+reward_function,starvation_terminate_-10,2,600,151.35,40285,31.88,10.358157585759573,68.0,517.98,308.8,1.0,3.42,1.3579784705429478,,results\experiments\runs\reward_function\starvation_terminate_-10_seed2
+reward_function,big_death_-50,0,600,154.47,40943,31.54,9.470060232983027,54.0,532.5,265.4,1.0,2.9,0.982935117168664,,results\experiments\runs\reward_function\big_death_-50_seed0
+reward_function,big_death_-50,1,600,147.94,39245,30.04,9.326197466474397,49.0,617.62,251.4,0.98,2.19,0.4917064764841733,,results\experiments\runs\reward_function\big_death_-50_seed1
+reward_function,big_death_-50,2,600,107.16,43182,24.04,16.09025563906964,65.0,1232.38,215.4,0.5,3.45,0.9864154096899025,,results\experiments\runs\reward_function\big_death_-50_seed2

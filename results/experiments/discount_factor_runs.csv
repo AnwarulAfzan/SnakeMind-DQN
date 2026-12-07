@@ -1,0 +1,13 @@
+experiment,variant,seed,episodes,training_time_sec,env_steps,eval_mean_score,eval_std_score,eval_max_score,eval_mean_steps,eval_mean_reward,eval_collision_rate,final_train_avg,auc_score,episodes_to_threshold,run_dir
+discount_factor,gamma=0.5,0,600,110.72,41222,23.9,13.73844598050244,50.0,1111.82,233.6,0.54,3.4,1.1905031010828713,,results\experiments\runs\discount_factor\gamma_0.5_seed0
+discount_factor,gamma=0.5,1,600,114.14,42480,34.48,10.474926330655173,57.0,533.24,334.8,1.0,4.01,1.0861281825508997,,results\experiments\runs\discount_factor\gamma_0.5_seed1
+discount_factor,gamma=0.5,2,600,115.3,42999,27.04,9.417656019305397,46.0,401.62,260.4,1.0,3.82,1.4169041220877914,,results\experiments\runs\discount_factor\gamma_0.5_seed2
+discount_factor,gamma=0.9,0,600,108.58,40101,32.1,11.604450237134134,70.0,539.76,311.0,1.0,3.05,1.2176316219025247,,results\experiments\runs\discount_factor\gamma_0.9_seed0
+discount_factor,gamma=0.9,1,600,105.52,39282,38.02,13.673286931466189,64.0,628.38,370.2,1.0,3.35,1.076036973243876,,results\experiments\runs\discount_factor\gamma_0.9_seed1
+discount_factor,gamma=0.9,2,600,112.26,41604,35.0,14.570027943889274,69.0,569.66,340.0,1.0,4.17,1.4391752995538734,,results\experiments\runs\discount_factor\gamma_0.9_seed2
+discount_factor,gamma=0.95,0,600,108.7,40272,23.76,9.17307506360048,49.0,361.76,227.6,1.0,3.02,1.3059183250332278,,results\experiments\runs\discount_factor\gamma_0.95_seed0
+discount_factor,gamma=0.95,1,600,103.36,42021,39.0,14.883218875016004,71.0,655.38,380.0,1.0,4.56,1.3399503621095374,,results\experiments\runs\discount_factor\gamma_0.95_seed1
+discount_factor,gamma=0.95,2,600,98.72,40024,35.6,10.709522750852178,62.0,560.34,346.0,1.0,3.74,1.303706711442299,,results\experiments\runs\discount_factor\gamma_0.95_seed2
+discount_factor,gamma=0.99,0,600,99.58,40339,29.54,9.88342252543756,64.0,466.68,285.4,1.0,3.6,1.2731781172851955,,results\experiments\runs\discount_factor\gamma_0.99_seed0
+discount_factor,gamma=0.99,1,600,102.41,41589,30.44,10.742173230510003,52.0,442.7,294.4,1.0,4.02,1.3109663450945683,,results\experiments\runs\discount_factor\gamma_0.99_seed1
+discount_factor,gamma=0.99,2,600,100.07,40650,4.74,5.9720778867756135,30.0,846.84,47.4,0.0,3.25,1.242437843856832,,results\experiments\runs\discount_factor\gamma_0.99_seed2

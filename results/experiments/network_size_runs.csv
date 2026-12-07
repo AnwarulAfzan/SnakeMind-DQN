@@ -1,0 +1,13 @@
+experiment,variant,seed,episodes,training_time_sec,env_steps,eval_mean_score,eval_std_score,eval_max_score,eval_mean_steps,eval_mean_reward,eval_collision_rate,final_train_avg,auc_score,episodes_to_threshold,run_dir
+network_size,32,0,600,62.53,36187,0.9,1.4880476182856899,7.0,338.76,7.8,0.12,0.4,0.1581301233830163,,results\experiments\runs\network_size\32_seed0
+network_size,32,1,600,70.22,40374,21.6,11.190374872894937,46.0,462.04,206.6,0.94,1.63,0.32293325848374965,,results\experiments\runs\network_size\32_seed1
+network_size,32,2,600,73.11,41569,31.34,11.852167630902812,52.0,709.64,304.2,0.92,2.73,0.9362147126064895,,results\experiments\runs\network_size\32_seed2
+network_size,64x64,0,600,91.21,40708,28.02,11.69945053654841,53.0,540.88,270.2,1.0,3.22,1.2319552675939613,,results\experiments\runs\network_size\64x64_seed0
+network_size,64x64,1,600,98.83,43571,32.26,10.395858673097688,59.0,510.5,312.6,1.0,4.88,1.2488437984656935,,results\experiments\runs\network_size\64x64_seed1
+network_size,64x64,2,600,90.56,40378,35.96,12.670003140956073,59.0,585.1,349.6,1.0,3.39,1.3248673137816853,,results\experiments\runs\network_size\64x64_seed2
+network_size,128x128,0,600,100.13,40339,29.54,9.88342252543756,64.0,466.68,285.4,1.0,3.6,1.2731781172851955,,results\experiments\runs\network_size\128x128_seed0
+network_size,128x128,1,600,111.06,41589,30.44,10.742173230510003,52.0,442.7,294.4,1.0,4.02,1.3109663450945683,,results\experiments\runs\network_size\128x128_seed1
+network_size,128x128,2,600,108.84,40650,4.74,5.9720778867756135,30.0,846.84,47.4,0.0,3.25,1.242437843856832,,results\experiments\runs\network_size\128x128_seed2
+network_size,256x256,0,600,133.93,38358,23.94,8.972543151874216,44.0,361.56,229.4,1.0,2.88,1.125379366756091,,results\experiments\runs\network_size\256x256_seed0
+network_size,256x256,1,600,155.74,47491,28.9,12.160910948692981,57.0,441.18,279.0,1.0,6.46,1.6872543817784516,580.0,results\experiments\runs\network_size\256x256_seed1
+network_size,256x256,2,600,137.3,40919,30.76,10.687700350192749,54.0,502.32,297.6,1.0,3.59,1.352874097117337,,results\experiments\runs\network_size\256x256_seed2

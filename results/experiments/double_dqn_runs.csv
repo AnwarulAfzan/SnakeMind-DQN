@@ -1,0 +1,7 @@
+experiment,variant,seed,episodes,training_time_sec,env_steps,eval_mean_score,eval_std_score,eval_max_score,eval_mean_steps,eval_mean_reward,eval_collision_rate,final_train_avg,auc_score,episodes_to_threshold,run_dir
+double_dqn,standard_dqn,0,600,135.86,40339,29.54,9.88342252543756,64.0,466.68,285.4,1.0,3.6,1.2731781172851955,,results\experiments\runs\double_dqn\standard_dqn_seed0
+double_dqn,standard_dqn,1,600,143.84,41589,30.44,10.742173230510003,52.0,442.7,294.4,1.0,4.02,1.3109663450945683,,results\experiments\runs\double_dqn\standard_dqn_seed1
+double_dqn,standard_dqn,2,600,138.18,40650,4.74,5.9720778867756135,30.0,846.84,47.4,0.0,3.25,1.242437843856832,,results\experiments\runs\double_dqn\standard_dqn_seed2
+double_dqn,double_dqn,0,600,146.87,40348,27.5,10.453492727508907,48.0,417.1,265.0,1.0,3.5,1.3219597965396956,,results\experiments\runs\double_dqn\double_dqn_seed0
+double_dqn,double_dqn,1,600,149.18,41036,30.24,9.694433496410532,48.0,454.82,292.4,1.0,4.11,1.3973304053376103,,results\experiments\runs\double_dqn\double_dqn_seed1
+double_dqn,double_dqn,2,600,152.18,42013,22.62,13.697742998950817,46.0,1121.66,220.8,0.54,3.58,1.3181317624840034,,results\experiments\runs\double_dqn\double_dqn_seed2

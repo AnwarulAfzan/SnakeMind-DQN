@@ -1,0 +1,13 @@
+experiment,variant,seed,episodes,training_time_sec,env_steps,eval_mean_score,eval_std_score,eval_max_score,eval_mean_steps,eval_mean_reward,eval_collision_rate,final_train_avg,auc_score,episodes_to_threshold,run_dir
+exploration,linear_10k,0,600,634.97,177659,29.44,11.735451262159911,54.0,433.0,284.4,1.0,23.94,16.47214420508522,145.0,results\experiments\runs\exploration\linear_10k_seed0
+exploration,linear_10k,1,600,622.55,174178,30.48,8.586272860365728,52.0,495.2,294.8,1.0,21.98,16.11642013108153,148.0,results\experiments\runs\exploration\linear_10k_seed1
+exploration,linear_10k,2,600,600.44,169304,23.06,9.331557168215467,48.0,362.68,220.6,1.0,24.09,13.8648053535363,167.0,results\experiments\runs\exploration\linear_10k_seed2
+exploration,linear_50k,0,600,106.7,40339,29.54,9.88342252543756,64.0,466.68,285.4,1.0,3.6,1.2731781172851955,,results\experiments\runs\exploration\linear_50k_seed0
+exploration,linear_50k,1,600,109.45,41589,30.44,10.742173230510003,52.0,442.7,294.4,1.0,4.02,1.3109663450945683,,results\experiments\runs\exploration\linear_50k_seed1
+exploration,linear_50k,2,600,107.55,40650,4.74,5.9720778867756135,30.0,846.84,47.4,0.0,3.25,1.242437843856832,,results\experiments\runs\exploration\linear_50k_seed2
+exploration,exponential_0.9995,0,600,674.05,188286,26.38,9.884826549736083,48.0,395.84,253.8,1.0,22.91,17.85541399386163,111.0,results\experiments\runs\exploration\exponential_0.9995_seed0
+exploration,exponential_0.9995,1,600,680.12,189457,28.06,9.461867615619562,48.0,413.1,270.6,1.0,22.95,18.217358024471384,97.0,results\experiments\runs\exploration\exponential_0.9995_seed1
+exploration,exponential_0.9995,2,600,720.72,202789,27.18,9.410567225741714,54.0,425.3,261.8,1.0,22.71,19.33518362253405,78.0,results\experiments\runs\exploration\exponential_0.9995_seed2
+exploration,exponential_0.99995,0,600,132.48,47741,31.64,9.757801692878935,57.0,475.56,306.4,1.0,7.65,2.4923966143950698,505.0,results\experiments\runs\exploration\exponential_0.99995_seed0
+exploration,exponential_0.99995,1,600,171.44,46567,32.42,13.543716066794932,65.0,533.54,314.2,1.0,7.13,2.2044604345573835,532.0,results\experiments\runs\exploration\exponential_0.99995_seed1
+exploration,exponential_0.99995,2,600,180.3,46194,29.96,11.929999914467045,55.0,486.86,289.6,1.0,6.59,2.275881499053069,546.0,results\experiments\runs\exploration\exponential_0.99995_seed2
